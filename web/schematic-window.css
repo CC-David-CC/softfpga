@@ -1,0 +1,35 @@
+html, body {
+  margin: 0;
+  height: 100%;
+  font-family: system-ui, sans-serif;
+  background: #fff;
+}
+
+body {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+}
+
+header {
+  padding: 6px 12px;
+  color: #333;
+  background: #f3f4f6;
+  border-bottom: 1px solid #d5d8de;
+  font-size: 12px;
+}
+
+main {
+  overflow: hidden;
+  cursor: grab;
+  touch-action: none;
+}
+
+main:active {
+  cursor: grabbing;
+}
+
+svg {
+  display: block;
+  transform-origin: 0 0;
+  user-select: none;
+}

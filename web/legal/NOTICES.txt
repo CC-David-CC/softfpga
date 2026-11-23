@@ -1,0 +1,48 @@
+Virtual FPGA Board source and licenses
+
+softfpga is by Şenol Gülgönül and contributors. The pinned README declares MIT.
+Original editor, FPGA model and examples:
+https://github.com/senolgulgonul/softfpga/tree/31ee89b82cfae3867dcc295826c55bfac71dd24b
+WebOS packaging and the Files adapter:
+https://github.com/CC-David-CC/softfpga/tree/webos/browser-files/web
+The two iCEBreaker examples retain their original ISC notices in the editor.
+
+The browser uses the YoWASP Yosys 0.66.1164 npm package. The WebAssembly files
+and resources are unchanged. The WebOS build renames the resource archive
+with a .data suffix and updates the loader's filename to match.
+YoWASP packaging and build scripts (ISC):
+https://codeberg.org/YoWASP/yosys/src/commit/e9539ba5f34a270a46bddf3085f9205a5de062c5
+Yosys 0.66 and its source archive (ISC):
+https://github.com/YosysHQ/yosys/releases/tag/v0.66
+ABC, the synthesis and verification library:
+https://github.com/YosysHQ/abc/tree/5d51a5e420f5de493d07bf61109a977248c86ffb
+yosys-slang and its recursive source repositories:
+https://github.com/povik/yosys-slang/tree/35de04061a71c6260f5879ae13855937baad58e1
+YoWASP JavaScript runtime (ISC):
+https://codeberg.org/YoWASP/runtime-js/src/commit/f2b5cacb9391efeb22316708d2bcac55d2f6b242
+Nanotar (MIT):
+https://github.com/unjs/nanotar/tree/10b6a2abf1195dcc3d61cac987705ae879733abe
+WASI SDK 33 and its LLVM and wasi-libc source pins:
+https://github.com/WebAssembly/wasi-sdk/tree/c10c0507deb3e5aad506f1f9f32084e49a21834b
+Jco 1.19.0 (Apache-2.0 with LLVM exception):
+https://github.com/bytecodealliance/jco/tree/jco-v1.19.0
+
+Neil Turley's netlistsvg browser release (MIT):
+https://github.com/nturley/netlistsvg/tree/c2e968f990523b2e95dc1ebc383dacb786a2b404
+The WebOS builder compiles the included schema ahead of time using Ajv 8.20.0
+(MIT). The schema checks run in the browser with no JavaScript code generation.
+https://github.com/ajv-validator/ajv/tree/v8.20.0
+
+The schematic layout uses the unmodified elkjs 0.3.0 npm distribution under
+the Eclipse Public License 1.0. Source and build instructions for this version
+are available from the project under the same license:
+https://github.com/kieler/elkjs/tree/a52b7ae8c8bdff7f24c6253799eb97021c3a9100
+Corresponding Java Eclipse Layout Kernel sources:
+https://github.com/eclipse-elk/elk/tree/bfb7196d3fded2e1467838ed7fa4aba7b5ea6ec9
+
+DOMPurify 3.5.0 sanitizes the generated diagrams before display. This
+distribution uses the Apache 2.0 license option.
+https://github.com/cure53/DOMPurify/tree/3.5.0
+
+The notices and license texts for these components and the schematic browser
+dependencies are available in this directory.

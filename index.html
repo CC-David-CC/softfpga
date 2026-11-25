@@ -430,6 +430,19 @@ button.file-tab.active {
 ::-webkit-scrollbar-track { background: var(--panel); }
 ::-webkit-scrollbar-thumb { background: var(--frame); border-radius: 5px; border: 2px solid var(--panel); }
 ::-webkit-scrollbar-thumb:hover { background: #aab; }
+@media (max-width: 920px) {
+  body { height: auto; overflow-y: auto; }
+  header, .toolbar { flex-wrap: wrap; }
+  .toolbar .tb-sep, .toolbar .tb-spacer { display: none; }
+  .app { flex-direction: column; height: auto; }
+  .col-editor, .col-board, .col-info { flex: none; width: 100%; border-right: 0; }
+  .col-editor, .col-board { border-bottom: 1px solid var(--frame); }
+  .editor-wrap { flex: none; height: clamp(220px, 50vh, 440px); }
+  .file-tabs { flex-wrap: wrap; }
+  button.file-tab { max-width: 100%; white-space: normal; overflow-wrap: anywhere; }
+  .board-stage { padding-inline: 6px; }
+  .pcb, #board-sel { max-width: 100%; }
+}
 </style>
 </head>
 <body>

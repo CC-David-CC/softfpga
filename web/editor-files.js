@@ -7,6 +7,12 @@ if (webosFiles) {
   const files = new Map();
   const clean = new Map();
   const editor = document.getElementById('editor');
+  document.getElementById('show-fpga-board').addEventListener('click', () => {
+    document.querySelector('.col-board').scrollIntoView({block: 'start'});
+  });
+  document.getElementById('show-fpga-editor').addEventListener('click', () => {
+    document.querySelector('.toolbar').scrollIntoView({block: 'start'});
+  });
   const resetEditor = window.newFile;
   const selectTab = window.setMode;
   const changeBoard = window.setBoard;

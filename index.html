@@ -2356,10 +2356,13 @@ function renderSwitches() {
     const pn=document.createElement('div'); pn.className='pin-lbl'; pn.textContent='pin '+bit;
     b.classList.toggle('on', !!swPos[bit]);
     b.title = net ? `pin ${bit} → ${nameForBit[bit]}` : `pin ${bit} — not connected`;
+    b.setAttribute('aria-label', 'Switch ' + bit);
+    b.setAttribute('aria-pressed', String(!!swPos[bit]));
     if (!net) b.style.opacity = '.45';
     b.addEventListener('click', () => {
       swPos[bit] ^= 1;
       b.classList.toggle('on', !!swPos[bit]);
+      b.setAttribute('aria-pressed', String(!!swPos[bit]));
       if (net && emu) {
         swState[net] = swPos[bit];
         emu.setNet(net, swPos[bit]);               // logic reacts at once, like on real hardware

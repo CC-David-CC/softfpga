@@ -1,0 +1,51 @@
+.phone-section-link { display: none; }
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --bg: #1c2128;
+    --panel: #232933;
+    --panel2: #29313d;
+    --frame: #596878;
+    --frame2: #414d5b;
+    --ink: #edf2f8;
+    --ink2: #d2dbe6;
+    --muted: #aab8c8;
+    --blue: #86c1ff;
+    --blue-dim: #354d69;
+    --blue-deep: #a0ccfa;
+    --green: #8ad5a3;
+    --amber: #ffca80;
+    --red: #ffa19b;
+  }
+
+  button, button.file-tab { background: var(--panel2); }
+  button:hover, button.file-tab:hover { background: var(--blue-dim); }
+  #editor, .la-read { color: var(--ink); }
+  .line-nums { background: var(--panel); color: var(--muted); }
+  .syn-area { background: var(--panel2); }
+  .syn-area svg { background: #fff; }
+  .syn-seg button.on, .syn-seg button.on:hover { color: #142439; }
+  .la-mark { stroke: var(--ink); }
+  .la-mark-head { fill: var(--ink); }
+}
+
+@media (max-width: 700px) {
+  body { touch-action: manipulation; }
+  button.phone-section-link { display: inline-block; }
+  .toolbar > button, #ex-btn { min-height: 44px; }
+  .ex-list { max-height: 65vh; overflow-y: auto; }
+  .ex-list button { min-height: 36px; }
+  .file-tab { min-height: 36px; }
+  .editor-wrap { height: clamp(140px, 35vh, 280px); }
+  #editor { font-size: 16px; }
+  .col-board .phead { flex-wrap: wrap; }
+  #show-fpga-editor { min-height: 36px; }
+
+  #pcb-softfpga { width: min(100%, 370px); }
+  #pcb-softfpga .dip { width: 100%; gap: 2px; }
+  #pcb-softfpga .sw-cell { flex: 1 1 0; min-width: 0; width: auto; }
+  #pcb-softfpga .sw-btn { width: min(36px, 100%); height: 44px; }
+  #pcb-softfpga .sw-btn::after { height: 16px; }
+  #pcb-softfpga .sw-btn.on::after { bottom: 25px; }
+}

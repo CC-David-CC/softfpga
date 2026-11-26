@@ -3,8 +3,8 @@
   grid-template-rows: minmax(0, 1fr) auto;
   min-width: 0;
   min-height: 0;
-  color: #d4d4d4;
-  background: #151a21;
+  color: light-dark(#1b1d20, #f3f6f8);
+  background: light-dark(#f4f4f5, #252a30);
 }
 
 .softfpga-workspace iframe {
@@ -22,5 +22,5 @@
 }
 
 .softfpga-workspace a {
-  color: #8bcaff;
+  color: light-dark(#20588b, #9ed1ff);
 }

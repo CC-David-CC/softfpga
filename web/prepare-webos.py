@@ -31,6 +31,13 @@ def source_for_workspace():
     code = script[1]
     markup = markup[:script.start()] + '<script type="module" src="./softfpga.mjs"></script>' + markup[script.end():]
     markup = re.sub(r'<link\b[^>]*https://fonts\.googleapis\.com[^>]*>\n?', "", markup)
+    appearance = (APP / "web" / "appearance.css").read_text(encoding="utf-8")
+    markup = replace_once(markup, "</head>", "<style>\n" + appearance + "</style>\n</head>")
+    markup = replace_once(markup, '  <div class="tb-spacer"></div>',
+        '  <button id="show-fpga-board" class="phone-section-link">Board</button>\n'
+        '  <div class="tb-spacer"></div>')
+    markup = replace_once(markup, '<span>FPGA Board</span>',
+        '<span>FPGA Board</span><button id="show-fpga-editor" class="phone-section-link">Editor</button>')
     markup = replace_once(
         markup,
         '  <button onclick="saveFile()"><span class="tb-btn-icon">💾</span>Save</button>',

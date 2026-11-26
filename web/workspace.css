@@ -17,8 +17,15 @@
   display: flex;
   justify-content: space-between;
   gap: 12px;
+  margin: 0;
   padding: 4px 8px;
+  color: inherit;
   font: 12px system-ui, sans-serif;
+}
+
+.softfpga-workspace footer [role="status"] {
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
 
 .softfpga-workspace a {
